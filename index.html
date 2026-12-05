@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>LUMÉA — Diseña tu luz</title>
+
+<link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<header>
+
+<a class="logo" href="#inicio">◉ LUMÉA<span>®</span>
+
+</a>
+
+<nav>
+
+<a href="#coleccion">Colección</a>
+
+<a href="#estudio">Estudio</a>
+
+<a href="#galeria">Galería</a>
+
+</nav>
+
+<button id="bag">Mi bolsa · <b id="count">0</b>
+
+</button>
+
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+
+<div class="intro">
+
+<small>01 / OBJETOS QUE CAMBIAN EL AMBIENTE</small>
+
+<h1>Enciende<br>tu <em>mundo.</em>
+
+</h1>
+
+<p>Diseñamos lámparas decorativas para que cada espacio tenga su propia personalidad.</p>
+
+<a class="btn" href="#estudio">Prueba la luz ↗</a>
+
+</div>
+
+<div class="scene">
+
+<div class="halo">
+
+</div>
+
+<div class="rings">
+
+</div>
+
+<div class="lamp">
+
+<div class="shade">
+
+</div>
+
+<div class="stem">
+
+</div>
+
+<div class="base">
+
+</div>
+
+</div>
+
+<div class="chip">● LUZ AMBIENTAL<br>
+
+<strong>Modo atardecer</strong>
+
+</div>
+
+<div class="chip bottom">DISEÑO / 001<br>✳ Colección Aura</div>
+
+</div>
+
+</section>
+
+<div class="ticker">
+
+<div>✳ COLOR A TU MANERA　 /　 LUZ QUE INSPIRA　 /　 DISEÑO CREATIVO　 /　 ✳ COLOR A TU MANERA　 /　 LUZ QUE INSPIRA　 /　 DISEÑO CREATIVO　 /　</div>
+
+</div>
+
+<section id="coleccion">
+
+<small>02 / CATÁLOGO</small>
+
+<h2>Objetos con <em>luz propia.</em>
+
+</h2>
+
+<div id="filters">
+
+<button data-filter="all" class="active">Todos</button>
+
+<button data-filter="mesa">Mesa</button>
+
+<button data-filter="ambiente">Ambiente</button>
+
+</div>
+
+<div id="products" class="grid">
+
+</div>
+
+</section>
+
+<section id="estudio">
+
+<small>03 / LABORATORIO DE LUZ</small>
+
+<h2>Tu espacio. Tus reglas.</h2>
+
+<div class="studio">
+
+<div id="room" class="room">
+
+<div class="window">
+
+</div>
+
+<div class="roomlamp">
+
+</div>
+
+<div class="desk">
+
+</div>
+
+<span>VISTA EN VIVO</span>
+
+</div>
+
+<div class="controls">
+
+<h3>Personaliza el ambiente</h3>
+
+<label>Color <input id="color" type="color" value="#ff8866">
+
+</label>
+
+<label>Intensidad <output id="level">75%</output>
+
+<input id="power" type="range" min="0" max="100" value="75">
+
+</label>
+
+<div class="presets">
+
+<button data-color="#ff8866">Atardecer</button>
+
+<button data-color="#a78bfa">Lavanda</button>
+
+<button data-color="#64e5cb">Océano</button>
+
+</div>
+
+<h3>Consumo estimado</h3>
+
+<div class="meter">
+
+<i id="bar">
+
+</i>
+
+</div>
+
+<p id="watts">
+
+</p>
+
+<small>Simulación de una lámpara LED de 8 W.</small>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="galeria">
+
+<small>04 / INSPIRACIÓN</small>
+
+<h2>La luz también es arte.</h2>
+
+<div class="gallery" id="gallery">
+
+</div>
+
+<h3>Una luz, muchos ambientes</h3>
+
+<video controls loop muted playsinline src="ambiente.mp4">
+
+</video>
+
+</section>
+
+<section id="contacto">
+
+<small>05 / HABLEMOS</small>
+
+<h2>Ilumina tu próximo proyecto.</h2>
+
+<form id="form">
+
+<label>Nombre<input required name="nombre" placeholder="Tu nombre">
+
+</label>
+
+<label>Correo<input required type="email" placeholder="tu@email.com">
+
+</label>
+
+<label>¿Qué buscas?<select>
+
+<option>Lámpara de mesa</option>
+
+<option>Iluminación ambiental</option>
+
+<option>Diseño personalizado</option>
+
+</select>
+
+</label>
+
+<label>Mensaje<textarea required placeholder="Cuéntanos tu idea">
+
+</textarea>
+
+</label>
+
+<button class="btn">Enviar consulta ↗</button>
+
+<p id="message" role="status">
+
+</p>
+
+</form>
+
+</section>
+
+</main>
+
+<footer>◉ LUMÉA · Proyecto escolar <a href="#inicio">Volver arriba ↑</a>
+
+</footer>
+
+<dialog id="cart">
+
+<button id="close">Cerrar ×</button>
+
+<h2>Tu bolsa</h2>
+
+<div id="items">
+
+</div>
+
+<h3 id="total">
+
+</h3>
+
+<button id="checkout" class="btn">Simular pedido</button>
+
+</dialog>
+
+<dialog id="photo">
+
+<button id="closePhoto">Cerrar ×</button>
+
+<img id="large" alt="Diseño de iluminación ampliado">
+
+</dialog>
+
+<div id="toast" role="status">
+
+</div>
+
+<script src="script.js">
+
+</script>
+
+</body>
+
+</html>
